@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "family": "COLLATZ",
+  "role": "book",
+  "visibility": "public",
+  "book": "CollatzFractalDynamicsResearch",
+  "cutover": "staged",
+  "legacy_authority_preserved": true
+}
